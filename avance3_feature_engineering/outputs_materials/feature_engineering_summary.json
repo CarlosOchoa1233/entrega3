@@ -1,0 +1,46 @@
+{
+  "original_shape": [
+    1000,
+    17
+  ],
+  "after_engineering": [
+    1000,
+    18
+  ],
+  "after_encoding": [
+    1000,
+    2021
+  ],
+  "after_selection": [
+    800,
+    10
+  ],
+  "selected_features": [
+    "energy_eV",
+    "fmax_eV_per_A",
+    "dmin_A",
+    "honeycomb_ok",
+    "interlayer_ok",
+    "error_was_missing",
+    "intercalant_In",
+    "error_error_type_2",
+    "error_error_type_3",
+    "error_nan"
+  ],
+  "train_shape": [
+    800,
+    10
+  ],
+  "test_shape": [
+    200,
+    10
+  ],
+  "target_distribution_train": {
+    "1": "673",
+    "0": "127"
+  },
+  "target_distribution_test": {
+    "1": "168",
+    "0": "32"
+  }
+}
